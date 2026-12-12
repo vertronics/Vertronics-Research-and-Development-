@@ -348,7 +348,7 @@ The development workflow prioritizes:
 
 **Product:** VERTRONICS COGNIFY  
 **Edition:** Research Edition  
-**Developer:** VERTRONICS ELECTRONICS  
+**Developer:** Vertex Electronics 
 **Website:** https://www.vertronicstech.com/  
 **Repository:** https://github.com/vertronic/Vertronics-Research-and-Development-
 
