@@ -1,0 +1,565 @@
+/* ============================================================
+   VERTRONICS COGNIFY
+   Official brand interface
+   ============================================================ */
+
+:root {
+    --brand-orange: #f04b00;
+    --brand-orange-dark: #d94100;
+    --brand-cream: #f5eee5;
+    --brand-white: #ffffff;
+    --brand-black: #171717;
+    --brand-charcoal: #292725;
+    --brand-muted: #77736e;
+
+    --glass-background: rgba(255, 255, 255, 0.66);
+    --glass-border: rgba(255, 255, 255, 0.85);
+    --glass-shadow: 0 12px 40px rgba(40, 30, 20, 0.055);
+}
+
+/* ============================================================
+   GLOBAL APPLICATION BACKGROUND
+   ============================================================ */
+
+html,
+body,
+.gradio-container,
+.gradio-container main {
+    background: var(--brand-cream) !important;
+    color: var(--brand-black) !important;
+    font-family: Arial, Helvetica, sans-serif !important;
+}
+
+.gradio-container {
+    max-width: 1180px !important;
+    margin: 0 auto !important;
+    padding: 32px 38px 45px !important;
+}
+
+/* Prevent Gradio's default dark surfaces from appearing. */
+
+.gradio-container .block,
+.gradio-container .form,
+.gradio-container .wrap,
+.gradio-container .container,
+.gradio-container .input-container,
+.gradio-container .secondary-wrap {
+    color: var(--brand-black) !important;
+}
+
+/* ============================================================
+   BRAND NAVIGATION
+   ============================================================ */
+
+#brand-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding: 12px 0 25px;
+    margin-bottom: 45px;
+
+    border-bottom: 1px solid rgba(23, 23, 23, 0.10);
+}
+
+.brand-identity {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.brand-logo {
+    width: 45px !important;
+    height: 45px !important;
+    object-fit: cover;
+    border-radius: 7px;
+    border: 1px solid rgba(0, 0, 0, 0.10);
+}
+
+.brand-name {
+    font-family: Georgia, serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--brand-black);
+}
+
+.brand-name span {
+    color: var(--brand-orange);
+}
+
+.brand-navigation-label {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--brand-muted);
+}
+
+/* ============================================================
+   HERO SECTION
+   ============================================================ */
+
+#hero-section {
+    margin-bottom: 42px;
+}
+
+.hero-eyebrow {
+    color: var(--brand-orange-dark);
+    font-family: monospace;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 19px;
+}
+
+.hero-eyebrow::before {
+    content: "";
+    display: block;
+    width: 42px;
+    height: 3px;
+    background: var(--brand-orange);
+    margin-bottom: 20px;
+}
+
+.hero-title {
+    font-size: clamp(36px, 5vw, 64px);
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -2.5px;
+    max-width: 900px;
+    margin: 0 0 18px;
+    color: var(--brand-black);
+}
+
+.hero-title span {
+    color: var(--brand-orange);
+}
+
+.hero-description {
+    max-width: 700px;
+    color: #69655f;
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+/* ============================================================
+   GLASS PANELS
+   IMPORTANT: app.py uses elem_classes=["glass-panel"]
+   ============================================================ */
+
+.glass-panel {
+    background: var(--glass-background) !important;
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+
+    border: 1px solid var(--glass-border) !important;
+    border-radius: 24px !important;
+
+    box-shadow: var(--glass-shadow) !important;
+
+    padding: 28px !important;
+    margin-bottom: 22px !important;
+}
+
+/* Remove dark backgrounds from nested Gradio wrappers. */
+
+.glass-panel > div,
+.glass-panel .block,
+.glass-panel .form,
+.glass-panel .wrap,
+.glass-panel .container,
+.glass-panel .input-container {
+    background: transparent !important;
+    color: var(--brand-black) !important;
+    box-shadow: none !important;
+}
+
+/* Section headings */
+
+.section-heading {
+    font-size: 21px;
+    font-weight: 700;
+    color: var(--brand-black);
+    margin-bottom: 7px;
+}
+
+.section-caption {
+    color: var(--brand-muted);
+    font-size: 12px;
+    line-height: 1.75;
+    margin-bottom: 20px;
+}
+
+/* ============================================================
+   QUESTION INPUT
+   ============================================================ */
+
+.gradio-container textarea,
+.gradio-container input[type="text"] {
+    background: rgba(255, 255, 255, 0.94) !important;
+    color: var(--brand-black) !important;
+
+    border: 1px solid rgba(23, 23, 23, 0.12) !important;
+    border-radius: 14px !important;
+
+    padding: 16px !important;
+    font-size: 14px !important;
+    line-height: 1.75 !important;
+
+    box-shadow: 0 4px 15px rgba(35, 29, 22, 0.035) !important;
+}
+
+.gradio-container textarea::placeholder,
+.gradio-container input::placeholder {
+    color: #96918a !important;
+    opacity: 1 !important;
+}
+
+.gradio-container textarea:focus,
+.gradio-container input[type="text"]:focus {
+    border-color: var(--brand-orange) !important;
+    outline: none !important;
+    box-shadow: 0 0 0 3px rgba(240, 75, 0, 0.11) !important;
+}
+
+/* Remove dark textbox wrapper surfaces. */
+
+.glass-panel .wrap:has(textarea),
+.glass-panel .container:has(textarea),
+.glass-panel .block:has(textarea) {
+    background: transparent !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+}
+
+/* ============================================================
+   BUTTONS
+   ============================================================ */
+
+.gradio-container button.primary,
+.gradio-container button.submit {
+    background: var(--brand-orange) !important;
+    color: var(--brand-white) !important;
+
+    border: 1px solid var(--brand-orange) !important;
+    border-radius: 12px !important;
+
+    min-height: 49px;
+    font-weight: 700 !important;
+
+    box-shadow: 0 5px 15px rgba(240, 75, 0, 0.15) !important;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease !important;
+}
+
+.gradio-container button.primary:hover,
+.gradio-container button.submit:hover {
+    background: var(--brand-orange-dark) !important;
+    border-color: var(--brand-orange-dark) !important;
+    transform: translateY(-1px);
+}
+
+.gradio-container button.secondary {
+    background: rgba(255, 255, 255, 0.85) !important;
+    color: var(--brand-black) !important;
+
+    border: 1px solid rgba(23, 23, 23, 0.12) !important;
+    border-radius: 12px !important;
+
+    min-height: 49px;
+}
+
+.gradio-container button.secondary:hover {
+    background: var(--brand-white) !important;
+    border-color: rgba(240, 75, 0, 0.35) !important;
+}
+
+/* ============================================================
+   RESEARCH ENGINE
+   ============================================================ */
+
+.engine-list {
+    display: grid;
+    gap: 17px;
+    margin-top: 22px;
+}
+
+.engine-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid rgba(23, 23, 23, 0.09);
+}
+
+.engine-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.engine-number {
+    color: var(--brand-orange);
+    font-family: monospace;
+    font-size: 10px;
+    letter-spacing: 1.2px;
+}
+
+.engine-title {
+    color: var(--brand-black);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.engine-description {
+    color: var(--brand-muted);
+    font-size: 12px;
+    line-height: 1.65;
+}
+
+/* ============================================================
+   ANSWER AND SOURCE OUTPUTS
+   ============================================================ */
+
+#answer-panel,
+#sources-panel {
+    background: rgba(255, 255, 255, 0.78) !important;
+
+    border: 1px solid rgba(23, 23, 23, 0.07) !important;
+    border-radius: 16px !important;
+
+    padding: 22px !important;
+    min-height: 105px;
+
+    color: var(--brand-charcoal) !important;
+}
+
+#answer-panel {
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+#sources-panel {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+#answer-panel h1,
+#answer-panel h2,
+#answer-panel h3 {
+    color: var(--brand-black);
+}
+
+#answer-panel strong,
+#sources-panel strong {
+    color: var(--brand-black);
+}
+
+#answer-panel code {
+    background: rgba(240, 75, 0, 0.09);
+    border-radius: 5px;
+    padding: 2px 5px;
+}
+
+/* ============================================================
+   SMALL LABELS
+   ============================================================ */
+
+.example-label {
+    color: var(--brand-muted);
+    font-family: monospace;
+    font-size: 10px;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    margin: 19px 0 5px;
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+
+#brand-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    margin-top: 45px;
+    padding-top: 23px;
+
+    border-top: 1px solid rgba(23, 23, 23, 0.10);
+
+    color: var(--brand-muted);
+    font-family: monospace;
+    font-size: 10px;
+    letter-spacing: 0.7px;
+}
+
+/* ============================================================
+   RESPONSIVE DESIGN
+   ============================================================ */
+
+@media (max-width: 700px) {
+    .gradio-container {
+        padding: 18px 16px 32px !important;
+    }
+
+    #brand-navigation {
+        margin-bottom: 32px;
+    }
+
+    .brand-navigation-label {
+        display: none;
+    }
+
+    .hero-title {
+        font-size: 38px;
+        letter-spacing: -1.5px;
+    }
+
+    .glass-panel {
+        padding: 20px !important;
+    }
+
+    #brand-footer {
+        flex-direction: column;
+    }
+}
+
+
+/* ============================================================
+   FINAL OUTPUT CONTRAST FIX
+   Targets the Gradio output containers and their rendered
+   Markdown descendants without changing the overall layout.
+   ============================================================ */
+
+/* Output panel surfaces */
+#answer-panel,
+#sources-panel {
+    background: #FFFFFF !important;
+    color: #202124 !important;
+    border: 1px solid rgba(23, 23, 23, 0.12) !important;
+    border-radius: 16px !important;
+}
+
+/* Gradio may render Markdown inside several nested elements.
+   Explicitly set foreground colors on the complete output tree. */
+#answer-panel,
+#answer-panel *,
+#sources-panel,
+#sources-panel * {
+    color: #202124 !important;
+    opacity: 1 !important;
+    text-shadow: none !important;
+}
+
+/* Keep nested output wrappers transparent so the panel surface
+   remains consistent and no white-on-white layer is introduced. */
+#answer-panel > div,
+#answer-panel .prose,
+#answer-panel .markdown,
+#answer-panel .html-container,
+#sources-panel > div,
+#sources-panel .prose,
+#sources-panel .markdown,
+#sources-panel .html-container {
+    background: transparent !important;
+    color: #202124 !important;
+}
+
+/* Answer typography */
+#answer-panel {
+    font-size: 14px !important;
+    line-height: 1.9 !important;
+}
+
+#answer-panel h1,
+#answer-panel h2,
+#answer-panel h3,
+#answer-panel h4,
+#answer-panel p,
+#answer-panel li,
+#answer-panel blockquote,
+#answer-panel td,
+#answer-panel th,
+#answer-panel span,
+#answer-panel strong,
+#answer-panel em {
+    color: #202124 !important;
+    opacity: 1 !important;
+}
+
+/* Source reference typography */
+#sources-panel {
+    background: #F1F5F9 !important;
+    color: #1E293B !important;
+    font-size: 13px !important;
+    line-height: 1.8 !important;
+}
+
+#sources-panel h1,
+#sources-panel h2,
+#sources-panel h3,
+#sources-panel h4,
+#sources-panel p,
+#sources-panel li,
+#sources-panel span,
+#sources-panel strong,
+#sources-panel em,
+#sources-panel code {
+    color: #1E293B !important;
+    opacity: 1 !important;
+}
+
+/* Code and preformatted content */
+#answer-panel code,
+#sources-panel code {
+    background: #F3F4F6 !important;
+    color: #7C2D12 !important;
+    border-radius: 5px !important;
+    padding: 2px 5px !important;
+}
+
+#answer-panel pre,
+#sources-panel pre {
+    background: #F3F4F6 !important;
+    color: #202124 !important;
+    border: 1px solid #E5E7EB !important;
+    border-radius: 8px !important;
+    padding: 12px !important;
+    overflow-x: auto !important;
+}
+
+#answer-panel pre *,
+#sources-panel pre * {
+    color: #202124 !important;
+}
+
+/* Links remain distinguishable while retaining brand orange. */
+#answer-panel a,
+#sources-panel a {
+    color: #C2410C !important;
+    text-decoration: underline !important;
+    opacity: 1 !important;
+}
+
+/* Horizontal rules and tables in generated Markdown */
+#answer-panel hr,
+#sources-panel hr {
+    border-color: #D6D3D1 !important;
+}
+
+#answer-panel table,
+#sources-panel table {
+    border-collapse: collapse !important;
+}
+
+#answer-panel th,
+#answer-panel td,
+#sources-panel th,
+#sources-panel td {
+    border-color: #D6D3D1 !important;
+}
