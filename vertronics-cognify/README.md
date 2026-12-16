@@ -6,7 +6,7 @@
 
 Cognify enables users to ask questions about indexed PDF documents and receive context-grounded responses using semantic retrieval and locally generated language-model outputs.
 
-Developed by **VERTRONICS ELECTRONICS**.
+Developed by **VERTEX ELECTRONICS**.
 
 ---
 
